@@ -1,0 +1,98 @@
+@import url("reset.css");
+
+@import url("fonts.css");
+
+
+.title {
+  font-family: Roboto, sans-serif;
+  color: rgb(98, 98, 255);
+  text-shadow: 1px 1px 2px rgb(84, 84, 84);
+  font-size: 50px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+p {
+  line-height: 20px;
+}
+
+
+
+
+.Ids {
+  display: inline-flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+  font-family: Roboto;
+  font-weight: 600;
+  margin-bottom: 30px;
+  margin-left: 340px;
+}
+
+a {
+  color: rgb(0, 83, 0);
+  font-size: 20px;
+  display: block;
+  margin-bottom: 20px;
+  font-family: PraysireDemo, serif;
+  font-weight: 600;
+}
+
+.Id0 {
+    margin-left: 10px;
+    display: block;
+    margin-bottom: 10px;
+    text-decoration: underline;
+}
+
+
+.Id1 {
+    margin-left: 10px;
+    display: block;
+    margin-bottom: 10px;
+    text-decoration: underline;
+}
+
+.Id2 {
+  margin-left: 10px;
+  display: block;
+  text-decoration: underline;
+}
+
+
+h2 {
+  text-align: center;
+  font-family: PraysireDemo, serif;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-style: wavy;
+  text-decoration-color:black;
+  color: rgb(0, 0, 101);
+}
+
+.Description {
+  font-family: Roboto, sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  margin-left: 340px;
+  width: 600px;
+  text-align: center;
+}
+
+.Статистика {
+  font-family: Roboto, sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  margin-left: 340px;
+  width: 600px;
+  text-align: center;
+}
+
+.Images {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
